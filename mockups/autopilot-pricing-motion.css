@@ -1,0 +1,3 @@
+body[data-design=direct] .scroll-plans .plan:not(.featured),body[data-design=atlas] .scroll-plans .plan:not(.featured){background:var(--paper)}
+.plans-scroll{position:relative;isolation:isolate;margin-top:24px}.plans-scroll>.plans{margin-top:0}.scroll-plans .plan{transform-origin:50% 12%;--plan-reveal:1}
+@media(min-width:901px){body[data-motion=on] .plans-scroll{height:calc(var(--plans-height) + 75svh)}body[data-motion=on] .plans-scroll>.plans{position:sticky;top:24px}body[data-motion=on] .scroll-plans{border-color:transparent;background:transparent}body[data-motion=on] .scroll-plans .plan{box-shadow:0 10px 35px rgb(0 0 0 / var(--plan-shadow,0))}}
